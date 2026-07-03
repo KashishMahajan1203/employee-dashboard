@@ -9,18 +9,19 @@ JavaScript
 (Add React, Tailwind CSS, Vite, etc. if applicable.)
 
 
----
- ```bash
+
 # Getting Started
-   # Clone the Repository
+**Clone the Repository**
 git clone https://github.com/KashishMahajan1203/employee-dashboard.git
-   # Navigate to the Project
+**Navigate to the Project**
 cd employee-dashboard
-   # Install Dependencies
+**Install Dependencies**
 npm install
-#  Run the Application
+**Run the Application**
 npm run dev
 #  Project Structure
+---
+ ```bash
 employee-dashboard/
 ├── src/
 ├── public/
